@@ -262,6 +262,13 @@ See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE). The intended repository
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **Language Scaling.**
 
 We can improve the learner. We can improve what is learned. We can improve how intelligence is expressed, generated, verified and relayed. And we can investigate how language and intelligence co-evolve.
