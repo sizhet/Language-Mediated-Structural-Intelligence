@@ -10,6 +10,7 @@ version: 0.1.0
 repository-code: "https://github.com/sizhet/Language-Mediated-Structural-Intelligence"
 url: "https://github.com/sizhet/Language-Mediated-Structural-Intelligence"
 license: Apache-2.0
+doi: 10.5281/zenodo.24669225
 abstract: >-
   Language-Mediated Structural Intelligence (LMSI) is an open,
   specification-first research program investigating the structural and

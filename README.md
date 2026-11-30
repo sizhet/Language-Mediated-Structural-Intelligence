@@ -274,6 +274,8 @@ Sizhe Tan & GPT-Obot. (2026). *Language-Mediated Structural Intelligence (LMSI):
 
 See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE). 
 
+DOI: 10.5281/zenodo.24669225
+
 ---
 
 ## 📚 DBM-SI Series Navigation

@@ -34,6 +34,7 @@ This research changelog uses a versioned, Keep a Changelog-inspired organization
 **Research date:** 2026-11-29  
 **Publication date:** Pending  
 **Status:** Initial research proposal, specifications and synthetic demonstrations; empirical LLM validation pending.
+**DOI** 10.5281/zenodo.24669225
 
 ### Added — Strategic research direction
 
