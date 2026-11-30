@@ -3,7 +3,7 @@
 All notable research, specification, evidence and repository changes will be recorded here.
 
 **Authors:** Sizhe Tan & GPT-Obot  
-**License:** Apache-2.0 (intended repository license)  
+**License:** Apache-2.0
 **Research date:** 2026-11-29
 
 > Do not only scale the learner. Scale the language it learns.

@@ -240,7 +240,7 @@ Language-Mediated-Structural-Intelligence/
 ├── CHANGELOG.md
 ├── CITATION.cff
 ├── LICENSE
-├── .zenodo.json              # Publication metadata 
+├── .zenodo.json              # Zenodo publication metadata 
 ├── GitHub-Release-Notes-v0.1.0.md
 ├── ResearchGate-Description.txt
 ├── LMSI-v0.1.0-ResearchGate-Overview.pdf
@@ -253,6 +253,8 @@ Language-Mediated-Structural-Intelligence/
 ├── implementation/          # Planned implementation entry point
 └── relay/                   # Collective research contributions
 ```
+
+The release layout above includes the publication assets for v0.1.0.
 
 ## 14. Open research invitation
 
