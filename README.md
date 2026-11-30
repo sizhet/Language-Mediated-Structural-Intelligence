@@ -268,11 +268,11 @@ See [RELAY-INVITATION.md](RELAY-INVITATION.md) and [EXT-008](extensions/EXT-008-
 
 ## 15. Citation and license
 
-Suggested citation (DOI to be added after archival publication):
+Suggested citation:
 
 Sizhe Tan & GPT-Obot. (2026). *Language-Mediated Structural Intelligence (LMSI): Reinterpreting and Extending Large Language Models through Artificial Intelligence Languages, Method Learning, and World Model Ecology*. Version 0.1.0.
 
-See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE). The intended repository license is Apache-2.0. No DOI or release date is asserted before publication.
+See [CITATION.cff](CITATION.cff) and [LICENSE](LICENSE). 
 
 ---
 
