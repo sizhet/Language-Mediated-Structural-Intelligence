@@ -65,6 +65,20 @@ These dimensions interact. Language Scaling is a proposed engineering dimension,
 
 We distinguish five forms: structural, operational, method, generative and evolutionary scaling. A useful extension may improve one while imposing costs on another. The net benefit must be measured rather than assumed.
 
+### Start Your Own Language Scaling Experiment
+
+You do not need to train a new foundation model to begin investigating Language Scaling.
+
+Choose a familiar intelligence structure, design a more expressive representation or method language, and compare its effectiveness against an information-matched natural-language baseline using an existing LLM.
+
+Start with a small, measurable experiment:
+
+- [Language-to-Scoring-Tree Round Trip](examples/EX-002-Language-to-Scoring-Tree-Round-Trip.md)
+- [SQL Perspective Representation Lab](examples/EX-003-SQL-Perspective-Representation-Lab.md)
+- [SQL Perspective Generation and Transfer Lab](examples/EX-004-SQL-Perspective-Generation-and-Transfer-Lab.md)
+
+A verified improvement, a negative result, or a newly localized residual can all become valuable contributions to Language Scaling.
+
 ## 4. A concrete example: beyond SQL query generation
 
 SQL is a powerful executable language for relational operations. But a query often implements a perspective that has already been selected. Who selected that perspective? Why is it useful? How can another perspective be generated when the first is insufficient?
@@ -226,7 +240,7 @@ Language-Mediated-Structural-Intelligence/
 ├── CHANGELOG.md
 ├── CITATION.cff
 ├── LICENSE
-├── .zenodo.json              # Publication metadata (staged as zenodo.json)
+├── .zenodo.json              # Publication metadata 
 ├── GitHub-Release-Notes-v0.1.0.md
 ├── ResearchGate-Description.txt
 ├── LMSI-v0.1.0-ResearchGate-Overview.pdf
@@ -239,8 +253,6 @@ Language-Mediated-Structural-Intelligence/
 ├── implementation/          # Planned implementation entry point
 └── relay/                   # Collective research contributions
 ```
-
-The release layout above includes planned publication assets. The implementation directory is not a claim of a completed runtime. See [CONTENTS](CONTENTS.md) for the detailed index.
 
 ## 14. Open research invitation
 

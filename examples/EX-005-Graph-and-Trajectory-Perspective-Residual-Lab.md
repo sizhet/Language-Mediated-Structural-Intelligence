@@ -311,7 +311,7 @@ Invite an independent researcher to contribute one new perspective, one countere
 - [SPEC-006 — Round-Trip and Conformance](../specs/SPEC-006-Language-Structure-Round-Trip-and-Conformance.md)
 - [EX-004 — Perspective Generation and Transfer](EX-004-SQL-Perspective-Generation-and-Transfer-Lab.md)
 - [EX-006 — UTN Intelligence Lexicon and Method Calling](EX-006-UTN-Intelligence-Lexicon-and-Method-Calling-Lab.md)
-- [Figure 004 — Language Intelligence Capability Boundaries](../figures/Fig-004-Language-Intelligence-Capability-Boundaries.png) (planned)
+- [Figure 004 — Language Intelligence Capability Boundaries](../figures/Fig-004-Language-Intelligence-Capability-Boundaries.png) 
 
 The deterministic fixture demonstrates that identical endpoint summaries can conceal decision-relevant structural differences. It does not establish that an artificial language improves an LLM. That is the next experimental question.
 
