@@ -35,6 +35,7 @@ A model with retrieval, a database, a solver, or a simulator is a different syst
 
 ![Computational carrier and intelligence spaces](../figures/Fig-001-Computational-Carrier-and-Intelligence-Spaces.png)
 
+*The containing relations in the figure are conceptual.*
 *Planned figure reference: carrier and target intelligence spaces are distinct analytical roles.*
 
 ## 3. Hypothesis and its scope

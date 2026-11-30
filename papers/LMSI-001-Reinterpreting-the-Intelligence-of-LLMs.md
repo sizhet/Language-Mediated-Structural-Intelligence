@@ -59,6 +59,8 @@ A graph may be serialized into text; a procedure may be described in sentences; 
 
 ![Computational carrier and intelligence spaces](../figures/Fig-001-Computational-Carrier-and-Intelligence-Spaces.png)
 
+*The containing relations in the figure are conceptual.*
+
 ## 4. Language as a Broad Intelligence Intermediate Representation
 
 LMSI proposes treating language as a broad, extensible intelligence intermediate representation (IR). The word universal denotes an aspiration toward cross-domain coverage, not a proof that every structure is losslessly expressible in natural language.

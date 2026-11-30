@@ -29,6 +29,7 @@ This paper does not replace the computational explanation of LLMs. It adds an ex
 ![Computational carrier and intelligence spaces](../figures/Fig-001-Computational-Carrier-and-Intelligence-Spaces.png)
 
 *Figure 1. Conceptual separation of computational carrier, linguistic representation, and target intelligence spaces. The interfaces are generally context-dependent and lossy; the diagram does not assert a bijection.*
+*The containing relations in the figure are conceptual.*
 
 | Space | Primary concern | Illustrative contents |
 |---|---|---|
