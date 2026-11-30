@@ -1,0 +1,43 @@
+{
+  "title": "Language-Mediated Structural Intelligence (LMSI): Reinterpreting and Extending Large Language Models through Artificial Intelligence Languages, Method Learning, and World Model Ecology",
+  "description": "<p>Language-Mediated Structural Intelligence (LMSI) is an open, specification-first research program investigating the structural and methodological intelligence carried by language and recovered by large language models. Its central research direction, Language Scaling, treats the design and extension of intelligence-bearing languages as an engineering variable complementary to parameter, data, and compute scaling. The framework distinguishes computational carriers from target intelligence spaces, intelligence recovery from spillover, and representation languages from generation and method languages. It explores Language Extension Intelligence Dividend (LEID), Structural Intelligence Density (SID), Universal Type and Name (UTN) organization, incremental LLM NX extension, selective world modeling, world intelligence inheritance, and verified language-intelligence co-evolution through Collective Learning and Relay. The initial version provides conceptual papers, proposed specifications, synthetic examples, deterministic demonstrations, and a falsifiable MVP validation roadmap. Comparative empirical LLM validation remains open.</p><p><strong>Do not only scale the learner. Scale the language it learns.</strong></p>",
+  "creators": [
+    {
+      "name": "Tan, Sizhe"
+    },
+    {
+      "name": "GPT-Obot"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "version": "0.1.0",
+  "keywords": [
+    "Language Scaling",
+    "Language-Mediated Structural Intelligence",
+    "Structural Intelligence",
+    "Large Language Models",
+    "Intelligence-Oriented Language Engineering",
+    "Artificial Intelligence Languages",
+    "Intelligence Representation Language",
+    "Intelligence Generation Language",
+    "Method Learning",
+    "Language Extension Intelligence Dividend",
+    "Structural Intelligence Density",
+    "Universal Type and Name",
+    "LLM NX",
+    "World Model Ecology",
+    "Selective World Modeling",
+    "Language-Intelligence Co-Evolution",
+    "Collective Learning",
+    "Cognitive Path Relay"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sizhet/Language-Mediated-Structural-Intelligence",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

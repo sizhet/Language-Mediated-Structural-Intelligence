@@ -1,0 +1,27 @@
+Language-Mediated Structural Intelligence (LMSI)
+
+Reinterpreting and Extending Large Language Models through Artificial Intelligence Languages, Method Learning, and World Model Ecology
+
+Language Scaling — A New Dimension of AI Intelligence Growth
+
+Do not only scale the learner. Scale the language it learns.
+
+Why can large language models recover and apply intelligence across mathematics, engineering, scientific reasoning, decision-making, and other domains whose underlying structures differ substantially from their computational carriers? LMSI investigates an often overlooked source of this capability: the structural and methodological intelligence already accumulated in human language.
+
+The project distinguishes computational carrier spaces from target intelligence spaces, intelligence recovery and reconstruction from intelligence generation and spillover, and linguistic representation from reliable native execution. Natural language can express not only knowledge but also operations, perspectives, constraints, methods, and methods for generating new methods. Its limitations, however, leave important residuals in exact computation, visual and spatial representation, dynamic interaction, grounding, and verification.
+
+This reinterpretation motivates Language Scaling: the deliberate design and extension of intelligence-bearing languages as an engineering variable complementary to parameter, data, and compute scaling. Rather than relying exclusively on a more powerful learner, can we create more valuable learning objects? For example, an artificial language for SQL analysis could express not only analytical perspectives but also methods for generating, evaluating, transferring, and refining those perspectives. Such extensions may improve effective intelligence even with a fixed underlying model.
+
+LMSI develops Intelligence-Oriented Language Engineering (IOLE), Intelligence Representation and Generation Languages, Language Extension Intelligence Dividend (LEID), Structural Intelligence Density (SID), and Universal Type and Name (UTN) organization. Its LLM NX concept describes incremental capability extension rather than measured performance multipliers. The framework also explores world intelligence inheritance, selective world modeling, and a World Model Ecology in which language-mediated intelligence cooperates with native computational models and grounded interaction.
+
+The initial v0.1.0 research baseline includes 14 papers, 8 proposed specifications, 8 illustrative examples, 8 extensions, and 6 research governance documents. It establishes 16 structural claims, 10 testable hypotheses, and 16 open residuals, supported by conceptual analysis, synthetic examples, deterministic demonstrations, and a staged validation roadmap. Comparative empirical LLM experiments remain open; Language Scaling is a proposed research direction, not an established quantitative scaling law.
+
+The project invites researchers in AI, language engineering, databases, robotics, scientific computing, and knowledge representation to begin with a small intelligence structure, design a better language for expressing or generating it, and test its recovery, transfer, operational fidelity, and lifecycle cost against information-matched baselines. Both positive results and counterexamples are valuable contributions to Collective Learning and Relay.
+
+Scale the language. Grow the method. Verify the intelligence. Relay the residual.
+
+Authors: Sizhe Tan & GPT-Obot
+
+Version: 0.1.0 | License: Apache-2.0
+
+Repository: https://github.com/sizhet/Language-Mediated-Structural-Intelligence
